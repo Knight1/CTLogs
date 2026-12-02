@@ -1,7 +1,7 @@
 {
   "is_all_logs": true,
-  "version": "98.5",
-  "log_list_timestamp": "2026-11-24T13:39:18Z",
+  "version": "98.15",
+  "log_list_timestamp": "2026-12-02T13:41:15Z",
   "operators": [
     {
       "name": "Google",
@@ -2730,6 +2730,87 @@
           "state": {
             "rejected": {
               "timestamp": "2026-11-24T16:00:00Z"
+            }
+          },
+          "temporal_interval": {
+            "start_inclusive": "2028-07-01T00:00:00Z",
+            "end_exclusive": "2029-01-01T00:00:00Z"
+          }
+        }
+      ]
+    },
+    {
+      "name": "SSL.com",
+      "email": [
+        "ctlogs@ssl.com"
+      ],
+      "logs": [],
+      "tiled_logs": [
+        {
+          "name": "sslcom_apollo2027h1",
+          "description": "SSL.com Apollo2027h1",
+          "log_id": "bVLqboyjva5WKR2XpjBVWj1RTSOX0b7TBDE1kdclJz8=",
+          "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEheHl9fk96mWRtpdnHJl9AuBX9JoCCCbCeNaieRvr2gedrBm6GkwFwR/l1xowqmh92Uh/J13p4whgNiNYI2ni9w==",
+          "submission_url": "https://log.apollo.ct.ssl.com/2027h1/",
+          "monitoring_url": "https://mon.apollo.ct.ssl.com/2027h1/",
+          "mmd": 60,
+          "state": {
+            "pending": {
+              "timestamp": "2026-12-01T13:42:17Z"
+            }
+          },
+          "temporal_interval": {
+            "start_inclusive": "2027-01-01T00:00:00Z",
+            "end_exclusive": "2027-07-01T00:00:00Z"
+          }
+        },
+        {
+          "name": "sslcom_apollo2027h2",
+          "description": "SSL.com Apollo2027h2",
+          "log_id": "Ub+Wl0hsGOo8dux9utzJxIvbrWyaN89zxMWtUWb/2gU=",
+          "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEWksEJFuR9SQAulvRyoGynpq7Vidve53F0H33JnAyX5pro0oND6wAW9Nkn2kSY+deJmR/gm1Gg2n0OAVSs5vfsg==",
+          "submission_url": "https://log.apollo.ct.ssl.com/2027h2/",
+          "monitoring_url": "https://mon.apollo.ct.ssl.com/2027h2/",
+          "mmd": 60,
+          "state": {
+            "pending": {
+              "timestamp": "2026-12-01T13:42:17Z"
+            }
+          },
+          "temporal_interval": {
+            "start_inclusive": "2027-07-01T00:00:00Z",
+            "end_exclusive": "2028-01-01T00:00:00Z"
+          }
+        },
+        {
+          "name": "sslcom_apollo2028h1",
+          "description": "SSL.com Apollo2028h1",
+          "log_id": "RbLWUBLpjLFRPD6Qlm16X5G3wqnso3OO6GIER4BHjaU=",
+          "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEOG/kpuR9Vqy5AsdFem8e31vn9xpgQZ8VsMlIjF7BnLIM+yR1dn1Z59MurXTQo/hKuoLcJ5rlmEGNqNyFPES7MQ==",
+          "submission_url": "https://log.apollo.ct.ssl.com/2028h1/",
+          "monitoring_url": "https://mon.apollo.ct.ssl.com/2028h1/",
+          "mmd": 60,
+          "state": {
+            "pending": {
+              "timestamp": "2026-12-01T13:42:17Z"
+            }
+          },
+          "temporal_interval": {
+            "start_inclusive": "2028-01-01T00:00:00Z",
+            "end_exclusive": "2028-07-01T00:00:00Z"
+          }
+        },
+        {
+          "name": "sslcom_apollo2028h2",
+          "description": "SSL.com Apollo2028h2",
+          "log_id": "7UHICbnwnTEQRj4kGrXcpoOKtC8zO3b6BixxT5muFqo=",
+          "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEXxK5dQrpRvs67Ht4U/WPXDeEwUw6KlmjF7JxvIkbsFUjGghsGrrlVq3SD2F3SVxJFZAHNoVU7g2zz61ygzaPtg==",
+          "submission_url": "https://log.apollo.ct.ssl.com/2028h2/",
+          "monitoring_url": "https://mon.apollo.ct.ssl.com/2028h2/",
+          "mmd": 60,
+          "state": {
+            "pending": {
+              "timestamp": "2026-12-01T13:42:17Z"
             }
           },
           "temporal_interval": {
