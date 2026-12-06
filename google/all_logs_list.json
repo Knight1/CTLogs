@@ -1,7 +1,7 @@
 {
   "is_all_logs": true,
-  "version": "99.0",
-  "log_list_timestamp": "2026-12-03T13:46:37Z",
+  "version": "99.2",
+  "log_list_timestamp": "2026-12-05T13:37:55Z",
   "operators": [
     {
       "name": "Google",
@@ -2730,6 +2730,78 @@
           "state": {
             "rejected": {
               "timestamp": "2026-11-24T16:00:00Z"
+            }
+          },
+          "temporal_interval": {
+            "start_inclusive": "2028-07-01T00:00:00Z",
+            "end_exclusive": "2029-01-01T00:00:00Z"
+          }
+        },
+        {
+          "name": "sheca_xuhui2027h1",
+          "description": "SHECA Xuhui2027h1",
+          "log_id": "+RCtkkjO+gbIYcBDpWtIXH0wPmCX8DpDwu+WRLbI4f0=",
+          "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEzN5kvInXz9Kc+K94MGGymBuiZXDDJ+mM7WexWHQc4fvHLIRZ2fUdYHP04yW1I9ffRTbri1/hAUsmlOuUWisJWQ==",
+          "submission_url": "https://ct-2027h1-sunlight-v2.sheca.com/",
+          "monitoring_url": "https://ct-2027h1-bucket-v2.sheca.com/",
+          "mmd": 60,
+          "state": {
+            "pending": {
+              "timestamp": "2026-12-04T13:35:15Z"
+            }
+          },
+          "temporal_interval": {
+            "start_inclusive": "2027-01-01T00:00:00Z",
+            "end_exclusive": "2027-07-01T00:00:00Z"
+          }
+        },
+        {
+          "name": "sheca_xuhui2027h2",
+          "description": "SHECA Xuhui2027h2",
+          "log_id": "0M/eLFpfe4p5o4Ktgmjeipcfnz2VCxMKaLGGaMhwOCo=",
+          "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEAlZ4njBMfR+/god6W9N/IArNB/J5BXPzsir/70EP2c1i6EncsIfBDQKOn+UD7esgyjRNTOQi86b4OgfsVD3NSQ==",
+          "submission_url": "https://ct-2027h2-sunlight-v2.sheca.com/",
+          "monitoring_url": "https://ct-2027h2-bucket-v2.sheca.com/",
+          "mmd": 60,
+          "state": {
+            "pending": {
+              "timestamp": "2026-12-04T13:35:15Z"
+            }
+          },
+          "temporal_interval": {
+            "start_inclusive": "2027-07-01T00:00:00Z",
+            "end_exclusive": "2028-01-01T00:00:00Z"
+          }
+        },
+        {
+          "name": "sheca_jingan2028h1",
+          "description": "SHECA Jingan2028h1",
+          "log_id": "i3TSu/f9SyQlbD4+zUdZTiUi76iW8s97Ekq3d5ImhzM=",
+          "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEFpu/2lLldSPR12mjlnwXiAycagc6u8H53lMuLj7mnCFFnw8E+SLaVBiZ2lLQPeq4ECoRJQEHezYi+9DINjb6rw==",
+          "submission_url": "https://ct-2028h1-sunlight-v2.sheca.com/",
+          "monitoring_url": "https://ct-2028h1-bucket-v2.sheca.com/",
+          "mmd": 60,
+          "state": {
+            "pending": {
+              "timestamp": "2026-12-04T13:35:15Z"
+            }
+          },
+          "temporal_interval": {
+            "start_inclusive": "2028-01-01T00:00:00Z",
+            "end_exclusive": "2028-07-01T00:00:00Z"
+          }
+        },
+        {
+          "name": "sheca_jingan2028h2",
+          "description": "SHECA Jingan2028h2",
+          "log_id": "ciE4T7qC8VrsJqxN49ajavzCJDltgdsSwhR7fx3ICME=",
+          "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEYfwR1z68zB47SH0AKPS7+hFFLfnvF1XMK5bh1H65Im/BXjOe5fMs2ZICbHTF8HKeVg4/brOZM7JFeSKsTtyORA==",
+          "submission_url": "https://ct-2028h2-sunlight-v2.sheca.com/",
+          "monitoring_url": "https://ct-2028h2-bucket-v2.sheca.com/",
+          "mmd": 60,
+          "state": {
+            "pending": {
+              "timestamp": "2026-12-04T13:35:15Z"
             }
           },
           "temporal_interval": {
