@@ -1,7 +1,7 @@
 {
   "is_all_logs": true,
-  "version": "99.6",
-  "log_list_timestamp": "2026-12-09T13:40:12Z",
+  "version": "100.0",
+  "log_list_timestamp": "2026-12-10T13:45:39Z",
   "operators": [
     {
       "name": "Google",
@@ -2371,8 +2371,8 @@
           "monitoring_url": "https://ct-log-api.godaddy.com/aquamarine2026h2/",
           "mmd": 60,
           "state": {
-            "qualified": {
-              "timestamp": "2026-09-30T13:40:00Z"
+            "usable": {
+              "timestamp": "2026-12-10T13:50:00Z"
             }
           },
           "temporal_interval": {
@@ -2389,8 +2389,8 @@
           "monitoring_url": "https://ct-log-api.godaddy.com/aquamarine2027h1/",
           "mmd": 60,
           "state": {
-            "qualified": {
-              "timestamp": "2026-09-30T13:40:00Z"
+            "usable": {
+              "timestamp": "2026-12-10T13:50:00Z"
             }
           },
           "temporal_interval": {
@@ -2407,8 +2407,8 @@
           "monitoring_url": "https://ct-log-api.godaddy.com/aquamarine2027h2/",
           "mmd": 60,
           "state": {
-            "qualified": {
-              "timestamp": "2026-09-30T13:40:00Z"
+            "usable": {
+              "timestamp": "2026-12-10T13:50:00Z"
             }
           },
           "temporal_interval": {
@@ -2425,8 +2425,8 @@
           "monitoring_url": "https://ct-log-api.godaddy.com/aquamarine2028h1/",
           "mmd": 60,
           "state": {
-            "qualified": {
-              "timestamp": "2026-09-30T13:40:00Z"
+            "usable": {
+              "timestamp": "2026-12-10T13:50:00Z"
             }
           },
           "temporal_interval": {
@@ -2443,8 +2443,8 @@
           "monitoring_url": "https://ct-log-api.godaddy.com/aquamarine2028h2/",
           "mmd": 60,
           "state": {
-            "qualified": {
-              "timestamp": "2026-09-30T13:40:00Z"
+            "usable": {
+              "timestamp": "2026-12-10T13:50:00Z"
             }
           },
           "temporal_interval": {
