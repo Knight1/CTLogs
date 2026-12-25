@@ -1,7 +1,7 @@
 {
   "is_all_logs": true,
-  "version": "103.0",
-  "log_list_timestamp": "2026-12-23T13:59:01Z",
+  "version": "104.1",
+  "log_list_timestamp": "2026-12-24T13:43:42Z",
   "operators": [
     {
       "name": "Google",
@@ -1096,8 +1096,8 @@
           "monitoring_url": "https://mon.sycamore.ct.letsencrypt.org/2026h2/",
           "mmd": 60,
           "state": {
-            "usable": {
-              "timestamp": "2025-11-27T03:00:00Z"
+            "rejected": {
+              "timestamp": "2026-12-24T13:40:00Z"
             }
           },
           "temporal_interval": {
